@@ -1,0 +1,13 @@
+size  assignments  minimum  multiplicity  second  multiplicity
+2 6 7 4 11 2
+3 24 24 1 27 1
+4 120 82 1 85 1
+5 720 280 1 283 1
+6 5040 956 1 959 1
+7 40320 3264 1 3267 1
+8 362880 11144 1 11147 1
+n = 16 minimum = 205762688
+n = 17 minimum = 702517760
+n = 18 minimum = 2398545664
+n = 19 minimum = 8189147136
+n = 20 minimum = 27959497216
